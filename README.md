@@ -17,10 +17,12 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/bandapraneeth/leetcode/tree/master/0001-two-sum) |
 | [2295-replace-elements-in-an-array](https://github.com/bandapraneeth/leetcode/tree/master/2295-replace-elements-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/bandapraneeth/leetcode/tree/master/0001-two-sum) |
 | [2295-replace-elements-in-an-array](https://github.com/bandapraneeth/leetcode/tree/master/2295-replace-elements-in-an-array) |
 ## Linked List
 |  |
