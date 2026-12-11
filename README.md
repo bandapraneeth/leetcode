@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/bandapraneeth/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3983-subsequence-after-one-replacement](https://github.com/bandapraneeth/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
@@ -36,4 +37,8 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/bandapraneeth/leetcode/tree/master/0002-add-two-numbers) |
+## Two Pointers
+|  |
+| ------- |
+| [3983-subsequence-after-one-replacement](https://github.com/bandapraneeth/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 <!---LeetCode Topics End-->
