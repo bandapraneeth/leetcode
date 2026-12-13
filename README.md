@@ -4,6 +4,7 @@
 ## String
 |  |
 | ------- |
+| [1844-replace-all-digits-with-characters](https://github.com/bandapraneeth/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/bandapraneeth/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3983-subsequence-after-one-replacement](https://github.com/bandapraneeth/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
