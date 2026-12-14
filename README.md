@@ -20,6 +20,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/bandapraneeth/leetcode/tree/master/0001-two-sum) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/bandapraneeth/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/bandapraneeth/leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bandapraneeth/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
@@ -52,4 +53,12 @@
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bandapraneeth/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/bandapraneeth/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/bandapraneeth/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
