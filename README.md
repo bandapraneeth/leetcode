@@ -91,4 +91,12 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/bandapraneeth/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/bandapraneeth/leetcode/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/bandapraneeth/leetcode/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
