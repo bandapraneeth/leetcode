@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/bandapraneeth/leetcode/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/bandapraneeth/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/bandapraneeth/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3983-subsequence-after-one-replacement](https://github.com/bandapraneeth/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
@@ -20,6 +21,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/bandapraneeth/leetcode/tree/master/0001-two-sum) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/bandapraneeth/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/bandapraneeth/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/bandapraneeth/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/bandapraneeth/leetcode/tree/master/2295-replace-elements-in-an-array) |
@@ -48,6 +50,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/bandapraneeth/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/bandapraneeth/leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
