@@ -4,6 +4,7 @@
 ## String
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/bandapraneeth/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/bandapraneeth/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bandapraneeth/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/bandapraneeth/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -21,6 +22,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/bandapraneeth/leetcode/tree/master/0001-two-sum) |
+| [1202-smallest-string-with-swaps](https://github.com/bandapraneeth/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bandapraneeth/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/bandapraneeth/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/bandapraneeth/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -33,6 +35,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/bandapraneeth/leetcode/tree/master/0001-two-sum) |
+| [1202-smallest-string-with-swaps](https://github.com/bandapraneeth/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [2295-replace-elements-in-an-array](https://github.com/bandapraneeth/leetcode/tree/master/2295-replace-elements-in-an-array) |
 ## Linked List
 |  |
@@ -59,6 +62,7 @@
 ## Sorting
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/bandapraneeth/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bandapraneeth/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
 |  |
@@ -74,10 +78,12 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/bandapraneeth/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1992-find-all-groups-of-farmland](https://github.com/bandapraneeth/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/bandapraneeth/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1992-find-all-groups-of-farmland](https://github.com/bandapraneeth/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Enumeration
 |  |
@@ -94,6 +100,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/bandapraneeth/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [2076-process-restricted-friend-requests](https://github.com/bandapraneeth/leetcode/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
