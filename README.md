@@ -51,6 +51,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/bandapraneeth/leetcode/tree/master/0002-add-two-numbers) |
 | [0319-bulb-switcher](https://github.com/bandapraneeth/leetcode/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/bandapraneeth/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/bandapraneeth/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Recursion
 |  |
@@ -88,11 +89,13 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/bandapraneeth/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/bandapraneeth/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1992-find-all-groups-of-farmland](https://github.com/bandapraneeth/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/bandapraneeth/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/bandapraneeth/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1992-find-all-groups-of-farmland](https://github.com/bandapraneeth/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Enumeration
@@ -124,4 +127,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/bandapraneeth/leetcode/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/bandapraneeth/leetcode/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
