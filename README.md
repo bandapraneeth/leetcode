@@ -7,6 +7,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/bandapraneeth/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/bandapraneeth/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bandapraneeth/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bandapraneeth/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/bandapraneeth/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/bandapraneeth/leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bandapraneeth/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -31,6 +32,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/bandapraneeth/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bandapraneeth/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/bandapraneeth/leetcode/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bandapraneeth/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/bandapraneeth/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/bandapraneeth/leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/bandapraneeth/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -45,6 +47,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/bandapraneeth/leetcode/tree/master/0001-two-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/bandapraneeth/leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bandapraneeth/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/bandapraneeth/leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/bandapraneeth/leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bandapraneeth/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -134,6 +137,7 @@
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bandapraneeth/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/bandapraneeth/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Brainteaser
 |  |
